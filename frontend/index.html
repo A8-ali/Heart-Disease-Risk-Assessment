@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سامانه طبقه‌بندی بیماری قلبی</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>سامانه طبقه‌بندی بیماری قلبی</h1>
+            <p>اطلاعات موردنیاز را وارد کنید.</p>
+        </header>
+
+        <form id="prediction-form">
+
+            <div class="form-grid">
+
+                <div class="field">
+                    <label>سن</label>
+                    <input type="number" lang="en" name="age" required>
+                </div>
+
+                <div class="field">
+                    <label>جنسیت (مرد: 1، زن: 0)</label>
+                    <input type="number" lang="en" name="sex" min="0" max="1" required>
+                </div>
+
+                <div class="field">
+                    <label>نوع درد قفسه سینه (1 تا 4)</label>
+                    <input type="number" lang="en" name="cp" min="1" max="4" required>
+                </div>
+
+                <div class="field">
+                    <label>فشار خون در حالت استراحت</label>
+                    <input type="number" lang="en" name="trestbps" required>
+                </div>
+
+                <div class="field">
+                    <label>کلسترول</label>
+                    <input type="number" lang="en" name="chol" required>
+                </div>
+
+                <div class="field">
+                    <label>قند خون ناشتا (1: بیشتر از 120، 0: غیر از آن)</label>
+                    <input type="number" lang="en" name="fbs" min="0" max="1" required>
+                </div>
+
+                <div class="field">
+                    <label>نتیجه نوار قلب (0 تا 2)</label>
+                    <input type="number" lang="en" name="restecg" min="0" max="2" required>
+                </div>
+
+                <div class="field">
+                    <label>حداکثر ضربان قلب</label>
+                    <input type="number" lang="en" name="thalach" required>
+                </div>
+
+                <div class="field">
+                    <label>آنژین ناشی از ورزش (1: بله، 0: خیر)</label>
+                    <input type="number" lang="en" name="exang" min="0" max="1" required>
+                </div>
+
+                <div class="field">
+                    <label>مقدار ST depression</label>
+                    <input type="number" lang="en" name="oldpeak" step="0.1" required>
+                </div>
+
+                <div class="field">
+                    <label>شیب قطعه ST (1 تا 3)</label>
+                    <input type="number" lang="en" name="slope" min="1" max="3" required>
+                </div>
+
+                <div class="field">
+                    <label>تعداد عروق اصلی (0 تا 3)</label>
+                    <input type="number" lang="en" name="ca" min="0" max="3" required>
+                </div>
+
+                <div class="field">
+                    <label>مقدار Thal (3، 6 یا 7)</label>
+                    <input type="number" lang="en" name="thal" required>
+                </div>
+
+            </div>
+
+            <button type="submit">اجرای طبقه‌بندی</button>
+
+        </form>
+
+        <section id="result" class="result hidden"></section>
+
+    </main>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
